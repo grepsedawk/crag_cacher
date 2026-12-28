@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@hotwired/stimulus": "^3.0.1",
-    "@hotwired/turbo": "^7.1.0",
+    "@hotwired/turbo": "^8.0.23",
     "@rails/ujs": "^7.0.3",
     "esbuild": "^0.17.11",
     "tailwindcss": "^3.0.24"
